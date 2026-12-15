@@ -1,22 +1,48 @@
 :root {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Inter, Arial, Helvetica, sans-serif;
   color: #f1f5f9;
-  background: #0b1019;
+  background: #0b0f17;
   color-scheme: dark;
   font-synthesis: none;
+  --bg: #0b0f17;
+  --panel: #151b26;
+  --panel-deep: #111721;
+  --border: #263041;
+  --border-soft: #202938;
+  --muted: #8995a8;
+  --text: #f1f5f9;
+  --accent: #3b82f6;
+  --success: #22c55e;
+  --warning: #f59e0b;
 }
 
 * {
   box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: #334155 transparent;
 }
 
-body {
-  margin: 0;
+html, body, #root {
+  width: 100%;
   min-width: 320px;
-  min-height: 100vh;
+  height: 100%;
 }
 
-button,
-input {
-  font: inherit;
+body { margin: 0; }
+
+button, input, select { font: inherit; }
+button { color: inherit; border: 0; cursor: pointer; }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button:focus-visible, input:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+h1, h2, p { margin: 0; }
+[hidden] { display: none !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
